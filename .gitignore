@@ -1,0 +1,35 @@
+# Bookmarker local state (per-user, never committed)
+.bookmarker/
+*.db
+*.db-journal
+
+# Raw exports — keep local, may contain private bookmarks
+bookmarks.js
+bookmarks*.zip
+twitter-*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.python-version
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
